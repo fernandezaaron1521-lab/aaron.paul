@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aaron's Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">Aaron</a>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <div class="nav-links">
+      <a href="#home" onclick="closeMenu()">Home</a>
+      <a href="#about" onclick="closeMenu()">About</a>
+      <a href="#gallery" onclick="closeMenu()">Gallery</a>
+      <a href="#contact" onclick="closeMenu()">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <p class="hero-subtitle">Portfolio</p>
+  <h1>Welcome</h1>
+  <div class="divider"></div>
+  <p class="hero-desc">
+    The purpose of this website is to train my skills, creativity, and gain more experience in coding.
+  </p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-wrapper">
+    <div class="about-photo">
+      <div class="about-photo-letter">A</div>
+    </div>
+    <div class="about-text">
+      <p class="section-label">Get to know me</p>
+      <h2>About Me</h2>
+      <div class="divider-left"></div>
+      <p>
+        Hi, my name is <span class="highlight">Aaron Paul B. Fernandez</span>,
+        17 years old, studying ICT at CMDI.
+        My hobbies are gaming, cooking, and playing instruments.
+        My dream is to live life comfortably.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gallery-header">
+    <p class="section-label">Moments captured</p>
+    <h2>Gallery</h2>
+  </div>
+
+  <div class="gallery-outer">
+    <button class="gallery-btn left" onclick="slideGallery(-1)">‹</button>
+
+    <div class="gallery-scroll" id="galleryScroll">
+      <img src="image1.webp" alt="Gallery 1">
+      <img src="image2.webp" alt="Gallery 2">
+      <img src="image3.webp" alt="Gallery 3">
+      <img src="image4.webp" alt="Gallery 4">
+      <img src="profile.jpg" alt="Gallery 5">
+    </div>
+
+    <button class="gallery-btn right" onclick="slideGallery(1)">›</button>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-header">
+    <p class="section-label">Let's connect</p>
+    <h2>Contacts</h2>
+    <div class="divider"></div>
+  </div>
+
+  <div class="contact-icons">
+
+    <a href="https://www.facebook.com/aaron.paul.14473426" target="_blank" class="contact-link">
+      <div class="contact-circle">F</div>
+      <span class="contact-label">Facebook</span>
+    </a>
+
+    <a href="mailto:fernandezaaron1521@gmail.com" class="contact-link">
+      <div class="contact-circle">E</div>
+      <span class="contact-label">Email</span>
+    </a>
+
+    <a href="tel:09074025393" class="contact-link">
+      <div class="contact-circle">P</div>
+      <span class="contact-label">Phone</span>
+    </a>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Aaron Paul B. Fernandez | Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
